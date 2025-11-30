@@ -1,0 +1,65 @@
+/* Write your CSS here */
+.item-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin: 10px;
+  margin-left: 0px;
+  min-height: 20vh;
+  min-width: 15vw;
+}
+.similar-product-image {
+  height: 18vh;
+  width: 12vw;
+  margin: 10px;
+  margin-left: 0px;
+}
+.similar-product-heading {
+  color: black;
+  font-size: 12px;
+  font-family: 'Roboto';
+  margin: 3px;
+  font-weight: bold;
+}
+.simialr-product-brand {
+  color: black;
+  font-size: 10px;
+  font-family: 'Roboto';
+  margin: 3px;
+}
+.price-rating-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.simialr-product-price {
+  color: black;
+  font-size: 10px;
+  font-family: 'Roboto';
+  margin: 3px;
+  font-weight: 700;
+}
+.similar-rating-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  height: 4vh;
+  width: 5vw;
+  background-color: #3b82f6;
+  border-radius: 5px;
+  margin-left: 40px;
+}
+.similar-product-rating {
+  color: #ffffff;
+  font-size: 12px;
+  font-family: 'Roboto';
+  font-weight: 500;
+}
+.similar-star-image {
+  height: 3vh;
+  width: 2vw;
+  margin: 2px;
+}
